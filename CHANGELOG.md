@@ -20,3 +20,4 @@
 - 2026-11-27 14:33 — Clarify the error text
 - 2026-11-30 09:34 — Record a follow-up in the notes
 - 2026-11-30 11:52 — Review the latest screen changes
+- 2026-11-30 15:23 — Polish button labels
