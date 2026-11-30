@@ -18,3 +18,4 @@
 - 2026-11-26 11:36 — Improve loading state copy
 - 2026-11-27 12:08 — Note today's progress
 - 2026-11-27 14:33 — Clarify the error text
+- 2026-11-30 09:34 — Record a follow-up in the notes
