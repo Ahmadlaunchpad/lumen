@@ -23,3 +23,4 @@
 - 2026-11-30 15:23 — Polish button labels
 - 2026-12-01 15:57 — Clarify form helper text
 - 2026-12-02 14:22 — Adjust the mobile spacing
+- 2026-12-02 16:08 — Refine the main screen copy
