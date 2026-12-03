@@ -24,3 +24,4 @@
 - 2026-12-01 15:57 — Clarify form helper text
 - 2026-12-02 14:22 — Adjust the mobile spacing
 - 2026-12-02 16:08 — Refine the main screen copy
+- 2026-12-03 10:33 — Record a follow-up in the notes
