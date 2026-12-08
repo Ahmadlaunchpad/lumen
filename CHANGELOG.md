@@ -29,3 +29,4 @@
 - 2026-12-03 16:55 — Note today's progress
 - 2026-12-04 11:57 — Clean up unused styles
 - 2026-12-08 09:29 — Improve loading state copy
+- 2026-12-08 11:38 — Fix a small layout overlap
