@@ -30,3 +30,4 @@
 - 2026-12-04 11:57 — Clean up unused styles
 - 2026-12-08 09:29 — Improve loading state copy
 - 2026-12-08 11:38 — Fix a small layout overlap
+- 2026-12-08 15:29 — Update the status labels
