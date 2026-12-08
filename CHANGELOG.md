@@ -28,3 +28,4 @@
 - 2026-12-03 14:33 — Adjust spacing in the layout
 - 2026-12-03 16:55 — Note today's progress
 - 2026-12-04 11:57 — Clean up unused styles
+- 2026-12-08 09:29 — Improve loading state copy
