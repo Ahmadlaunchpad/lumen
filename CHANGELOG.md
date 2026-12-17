@@ -36,3 +36,4 @@
 - 2026-12-10 13:45 — Update settings descriptions
 - 2026-12-10 16:28 — Clean up unused styles
 - 2026-12-16 09:39 — Polish button labels
+- 2026-12-17 10:20 — Polish button labels
