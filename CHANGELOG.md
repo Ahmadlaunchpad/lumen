@@ -37,3 +37,4 @@
 - 2026-12-10 16:28 — Clean up unused styles
 - 2026-12-16 09:39 — Polish button labels
 - 2026-12-17 10:20 — Polish button labels
+- 2026-12-17 14:40 — Tidy list empty states
